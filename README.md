@@ -1,0 +1,2 @@
+# AIproject_stu
+该项目目前是基于streamlit调用api的一个简单练习demo
